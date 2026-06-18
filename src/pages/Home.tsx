@@ -78,7 +78,7 @@ export default function Home() {
         </div>
         <div className="relative z-10 max-w-5xl">
           <p className="hero-sub text-white/40 text-xs tracking-[0.35em] uppercase mb-8">
-            Ammar Shahid — Photography & Visual Storytelling
+            Kashmir Studio — Film & Photography
           </p>
           <h1 className="font-serif text-6xl md:text-8xl lg:text-[108px] leading-[0.9] text-white mb-10">
             <span className="hero-line block">Pakistan</span>
@@ -108,7 +108,7 @@ export default function Home() {
       <section className="border-b border-white/6 py-14 px-6 md:px-16" data-testid="section-stats">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-0 divide-x divide-white/6">
           {[
-            { end: 12, suffix: "+", label: "Years Shooting" },
+            { end: 15, suffix: "+", label: "Years Shooting" },
             { end: 300, suffix: "+", label: "Weddings Covered" },
             { end: 4, suffix: "", label: "Provinces Worked" },
             { end: 8, suffix: "", label: "Awards & Features" },
@@ -208,7 +208,7 @@ export default function Home() {
               Pakistan is a<br /><em className="text-white/60">photographer's country.</em>
             </h2>
             <p className="reveal-up text-white/50 leading-relaxed mb-6">
-              Based in Lahore, working across Pakistan and internationally. A decade spent documenting the country's weddings, landscapes, people, and stories — from the lanes of the Walled City to the peaks of Gilgit-Baltistan.
+              Based in Gujar Khan, Rawalpindi, and Islamabad, working across Pakistan and internationally. Fifteen years spent documenting the country's weddings, landscapes, people, and stories — from the Pothohar region to the peaks of Gilgit-Baltistan.
             </p>
             <p className="reveal-up text-white/40 leading-relaxed mb-10 text-sm">
               I believe in photographs that are true to what they show. No heavy filters, no manufactured mood — just the light that was there, the expression that happened, the moment as it was.
@@ -221,7 +221,7 @@ export default function Home() {
           </div>
           <div className="reveal-up relative">
             <div className="aspect-[3/4] overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&q=80" alt="Ammar Shahid"
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&q=80" alt="Kashmir Studio"
                 className="w-full h-full object-cover" />
             </div>
             <div className="absolute -bottom-6 -left-6 w-32 h-32 border border-white/10" />

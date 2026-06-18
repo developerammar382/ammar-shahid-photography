@@ -113,13 +113,13 @@ export default function BlogPost() {
           <div className="w-14 h-14 overflow-hidden shrink-0">
             <img
               src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80"
-              alt="Ammar Shahid"
+              alt="Kashmir Studio"
               className="w-full h-full object-cover"
             />
           </div>
           <div>
-            <p className="text-white text-sm font-medium">Ammar Shahid</p>
-            <p className="text-white/40 text-xs">Photographer & Writer — Lahore, Pakistan</p>
+            <p className="text-white text-sm font-medium">Kashmir Studio</p>
+            <p className="text-white/40 text-xs">Film & Photography — Gujar Khan, Rawalpindi, Islamabad</p>
           </div>
         </div>
 

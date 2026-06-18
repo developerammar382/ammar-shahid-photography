@@ -1,8 +1,8 @@
 <div align="center">
 
-# ✦ Ammar Shahid Photography
+# ✦ Kashmir Studio (Film & Photography)
 
-**A full-featured photography portfolio & client delivery platform — built for a Lahore-based Pakistani photographer.**
+**A full-featured photography portfolio & client delivery platform — built for a Gujar Khan, Rawalpindi, and Islamabad-based film & photography studio.**
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=white)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
@@ -10,15 +10,15 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![GSAP](https://img.shields.io/badge/GSAP-3-88CE02?style=flat-square&logo=greensock&logoColor=white)](https://gsap.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-white?style=flat-square)](LICENSE)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-asphotography--portfolio--vercel--app-success?style=flat-square&logo=vercel&logoColor=white)](https://asphotography-portfolio.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-kashmirstudio--portfolio--vercel--app-success?style=flat-square&logo=vercel&logoColor=white)](https://kashmirstudio-portfolio.vercel.app)
 
 <br />
 
-**[→ View Live Demo](https://asphotography-portfolio.vercel.app)**
+**[→ View Live Demo](https://kashmirstudio-portfolio.vercel.app)**
 
 <br />
 
-*Pakistan through the lens — a complete photography business platform built entirely frontend-only.*
+*15 years of capturing weddings and events across Pakistan — a complete photography business platform built entirely frontend-only.*
 
 <br />
 
@@ -30,7 +30,7 @@
 
 A premium photography portfolio and client delivery platform designed around the Pakistani wedding market and photography industry. Covers the full photographer workflow — showcasing work publicly, letting clients download galleries, proof selects, leave comments, and track download history — with a full admin dashboard for managing the entire business.
 
-Built for **Ammar Shahid**, a Lahore-based photographer with over a decade of work spanning weddings, editorial, portrait, and landscape photography across Pakistan and beyond.
+Built for **Kashmir Studio**, a film & photography studio based in Gujar Khan, Rawalpindi, and Islamabad with 15 years of experience covering weddings and events across Pakistan.
 
 <br />
 
@@ -99,7 +99,7 @@ Images          Unsplash (CDN — no API key needed)
 ## Project Structure
 
 ```
-ammar-shahid-photography/
+kashmir-studio-photography/
 ├── public/                          # Static assets, favicon, robots.txt
 ├── src/
 │   ├── components/                  # Header, Footer, Lightbox, UI primitives
@@ -146,8 +146,8 @@ ammar-shahid-photography/
 
 ```bash
 # Clone the repository
-git clone https://github.com/ammarshahid/ammar-shahid-photography.git
-cd ammar-shahid-photography
+git clone https://github.com/kashmirstudio/kashmir-studio-photography.git
+cd kashmir-studio-photography
 
 # Install frontend dependencies
 pnpm install
@@ -273,6 +273,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 <div align="center">
 
-Built in Lahore · Photographed across Pakistan · Runs anywhere
+Built in Gujar Khan · Photographed across Pakistan · Runs anywhere
 
 </div>

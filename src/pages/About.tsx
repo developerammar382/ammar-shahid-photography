@@ -60,13 +60,13 @@ export default function About() {
         <div>
           <p className="about-hero-el text-white/30 text-[10px] tracking-[0.35em] uppercase mb-6">About</p>
           <h1 className="about-hero-el font-serif text-6xl md:text-7xl text-white leading-[0.95] mb-10">
-            Ammar<br /><em className="text-white/50">Shahid</em>
+            Kashmir<br /><em className="text-white/50">Studio</em>
           </h1>
           <p className="about-hero-el text-white/60 text-lg leading-relaxed mb-6">
-            Lahore-based photographer with over a decade of work spanning weddings, editorial, portrait, and commercial photography — across Pakistan and internationally.
+            Film & photography studio based in Gujar Khan, Rawalpindi, and Islamabad with 15 years of experience covering weddings and events across Pakistan.
           </p>
           <p className="about-hero-el text-white/40 leading-relaxed mb-6">
-            I started shooting at nineteen in the lanes of the Walled City — a borrowed Canon, no plan, and more curiosity than skill. Lahore taught me to see. Every project since has been an attempt to see more clearly.
+            We started shooting 15 years ago with a passion for capturing moments. The Pothohar region taught us to see. Every project since has been an attempt to see more clearly.
           </p>
           <p className="about-hero-el text-white/40 leading-relaxed mb-10">
             I work in weddings because Pakistani ceremonies are among the most emotionally rich events a photographer can document — three days of colour, movement, and real feeling. I work in landscapes because Pakistan is one of the most visually extraordinary countries on earth and most of it goes unphotographed. I take commercial work seriously because clients deserve images that do real work in the world.
@@ -82,13 +82,13 @@ export default function About() {
           <div className="aspect-[3/4] overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&q=80"
-              alt="Ammar Shahid"
+              alt="Kashmir Studio"
               className="w-full h-full object-cover"
             />
           </div>
           <div className="absolute -bottom-6 -left-6 w-32 h-32 border border-white/10" />
           <div className="absolute top-6 -right-4 bg-black border border-white/8 px-5 py-4">
-            <p className="font-serif text-3xl text-white">12+</p>
+            <p className="font-serif text-3xl text-white">15+</p>
             <p className="text-white/30 text-[10px] tracking-widest uppercase mt-1">Years Shooting</p>
           </div>
         </div>

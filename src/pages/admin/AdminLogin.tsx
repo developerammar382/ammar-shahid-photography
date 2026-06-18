@@ -47,7 +47,7 @@ export default function AdminLogin() {
             <Lock size={15} className="text-white/50" />
           </div>
           <h1 className="font-serif text-3xl text-white mb-2">Admin Dashboard</h1>
-          <p className="text-white/35 text-xs tracking-wider">Ammar Shahid Photography</p>
+          <p className="text-white/35 text-xs tracking-wider">Kashmir Studio</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4" data-testid="form-admin-login">

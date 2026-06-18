@@ -7,9 +7,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8">
         {/* Brand */}
         <div className="md:col-span-1">
-          <p className="font-serif text-2xl text-white mb-2">Ammar Shahid</p>
-          <p className="text-white/35 text-xs tracking-[0.15em] uppercase mb-4">Photography & Visual Storytelling</p>
-          <p className="text-white/25 text-xs leading-relaxed">Based in Lahore, Pakistan<br />Available Nationwide & Abroad</p>
+          <p className="font-serif text-2xl text-white mb-2">Kashmir Studio</p>
+          <p className="text-white/35 text-xs tracking-[0.15em] uppercase mb-4">Film & Photography</p>
+          <p className="text-white/25 text-xs leading-relaxed">Based in Gujar Khan, Rawalpindi, Islamabad<br />Available Nationwide & Abroad</p>
         </div>
 
         {/* Work links */}
@@ -39,7 +39,7 @@ export default function Footer() {
               { to: "/booking", label: "Book a Session" },
               { to: "/faq", label: "FAQ" },
               { to: "/contact", label: "Contact" },
-              { to: "/client", label: "Client Login" },
+              // { to: "/client", label: "Client Login" },
             ].map(link => (
               <Link key={link.to} to={link.to}
                 className="text-xs tracking-[0.12em] uppercase text-white/35 hover:text-white/70 transition-colors">
@@ -53,11 +53,11 @@ export default function Footer() {
         <div>
           <p className="text-white/20 text-[9px] tracking-[0.3em] uppercase mb-4">Contact</p>
           <div className="flex flex-col gap-2.5 text-xs text-white/35">
-            <a href="mailto:hello@ammarshahid.pk" className="hover:text-white/65 transition-colors">
-              hello@ammarshahid.pk
+            <a href="mailto:kashmirstudio35@gmail.com" className="hover:text-white/65 transition-colors">
+              kashmirstudio35@gmail.com
             </a>
-            <span>+92 300 123 4567</span>
-            <span className="mt-2 text-white/20">Booking Nov 2025 – Feb 2026</span>
+            <span>03339566039</span>
+            <span className="mt-2 text-white/20">Booking for 2025–2026</span>
           </div>
           <div className="flex gap-4 mt-5">
             {["Instagram", "Behance", "LinkedIn"].map(s => (
@@ -72,11 +72,11 @@ export default function Footer() {
 
       <div className="max-w-7xl mx-auto mt-14 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-white/15 text-[10px] tracking-wider">
-          &copy; {year} Ammar Shahid Photography. All rights reserved.
+          &copy; {year} Kashmir Studio. All rights reserved.
         </p>
-        <Link to="/admin" className="text-white/10 hover:text-white/25 transition-colors text-[9px] tracking-widest uppercase">
+        {/* <Link to="/admin" className="text-white/10 hover:text-white/25 transition-colors text-[9px] tracking-widest uppercase">
           Admin
-        </Link>
+        </Link> */}
       </div>
     </footer>
   );

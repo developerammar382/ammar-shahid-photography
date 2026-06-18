@@ -196,35 +196,35 @@ const COMMERCIAL_PHOTOS: Photo[] = [
 export let PORTFOLIO_ALBUMS: Album[] = [
   {
     id: "a1",
-    title: "A Lahore Baraat",
+    title: "A Rawalpindi Baraat",
     category: "Weddings",
     coverImage: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1400&q=80",
     photoCount: 10,
     date: "December 2023",
-    location: "Lahore, Punjab",
-    description: "A grand three-day Pakistani wedding in the heart of Lahore. The Baraat procession wound through the old city at dusk — dhol beats, marigolds, and a groom on horseback. Everything the light touched turned gold.",
+    location: "Rawalpindi, Punjab",
+    description: "A grand three-day Pakistani wedding in the heart of Rawalpindi. The Baraat procession wound through the city at dusk — dhol beats, marigolds, and a groom on horseback. Everything the light touched turned gold.",
     photos: WEDDING_PHOTOS,
   },
   {
     id: "a2",
-    title: "Karachi Fashion Week",
+    title: "Islamabad Fashion Week",
     category: "Editorial",
     coverImage: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1400&q=80",
     photoCount: 9,
     date: "March 2024",
-    location: "Karachi, Sindh",
-    description: "Official editorial coverage for Pakistan Fashion Week. Backstage, runway, and street-style — capturing the energy of Pakistan's most dynamic fashion moment across three days.",
+    location: "Islamabad, ICT",
+    description: "Official editorial coverage for Islamabad Fashion Week. Backstage, runway, and street-style — capturing the energy of Pakistan's capital fashion moment across three days.",
     photos: EDITORIAL_PHOTOS,
   },
   {
     id: "a3",
-    title: "New Islamabad",
+    title: "Gujar Khan Development",
     category: "Commercial",
     coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1400&q=80",
     photoCount: 8,
     date: "October 2023",
-    location: "Islamabad, ICT",
-    description: "Architectural documentation for a leading real estate developer in the twin cities. Glass towers, wide boulevards, and the Margalla Hills as backdrop — the new face of Pakistan's capital.",
+    location: "Gujar Khan, Punjab",
+    description: "Architectural documentation for a leading real estate developer in Gujar Khan. Modern developments, wide boulevards, and the Pothohar plateau as backdrop — the growing face of this historic city.",
     photos: COMMERCIAL_PHOTOS,
   },
   {
@@ -240,24 +240,24 @@ export let PORTFOLIO_ALBUMS: Album[] = [
   },
   {
     id: "a5",
-    title: "The Old City",
+    title: "Rawalpindi Bazaar",
     category: "Portraits",
     coverImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1400&q=80",
     photoCount: 8,
     date: "February 2024",
-    location: "Walled City, Lahore",
-    description: "A portrait series made inside the Walled City of Lahore — artisans, chai wallahs, students, and elders. Shot in the narrow lanes of Androon Shehr at first light before the city woke.",
+    location: "Rawalpindi, Punjab",
+    description: "A portrait series made in the bustling bazaars of Rawalpindi — artisans, chai wallahs, students, and elders. Shot in the narrow lanes at first light before the city woke.",
     photos: PORTRAIT_PHOTOS,
   },
   {
     id: "a6",
-    title: "A Nathia Gali Nikah",
+    title: "A Murree Nikah",
     category: "Weddings",
     coverImage: "https://images.unsplash.com/photo-1529636798458-92182e662485?w=1400&q=80",
     photoCount: 10,
     date: "June 2024",
-    location: "Nathia Gali, KPK",
-    description: "A destination Nikah in the pine forests of Nathia Gali. The ceremony took place under open sky at 2,500 metres — cedar trees, fresh air, and light that fell soft and even all afternoon.",
+    location: "Murree, Punjab",
+    description: "A destination Nikah in the pine forests of Murree. The ceremony took place under open sky — cedar trees, fresh air, and light that fell soft and even all afternoon.",
     photos: [...WEDDING_PHOTOS].reverse(),
   },
 ];
@@ -267,7 +267,7 @@ export let PORTFOLIO_ALBUMS: Album[] = [
 export let CLIENT_ALBUMS: ClientAlbum[] = [
   {
     id: "c1",
-    title: "Zara & Bilal — Lahore Wedding",
+    title: "Zara & Bilal — Rawalpindi Wedding",
     clientName: "Zara & Bilal",
     date: "December 14, 2023",
     coverImage: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1400&q=80",
@@ -280,16 +280,16 @@ export let CLIENT_ALBUMS: ClientAlbum[] = [
       { id: "dh3", photoId: "w6", photoTitle: "Nikah ceremony", downloadedAt: "2024-01-11T14:25:00Z", device: "Samsung Galaxy S24" },
     ],
     comments: [
-      { id: "cm1", author: "Ammar Shahid", text: "Your gallery is ready! Three days, four hundred frames, and some of the most beautiful light I've ever worked in. Let me know if you'd like any specific edits before printing.", createdAt: "2024-01-08T09:00:00Z", isPhotographer: true },
-      { id: "cm2", author: "Zara A.", text: "Ammar bhai, we are absolutely speechless! The Baraat photos are incredible — Ami is already crying 😭❤️ Thank you so much!", createdAt: "2024-01-10T11:15:00Z", isPhotographer: false },
-      { id: "cm3", author: "Ammar Shahid", text: "Masha'Allah! That Baraat light was something else. Let me know when you're ready to design the album — I'd love to help pick the layout.", createdAt: "2024-01-10T12:00:00Z", isPhotographer: true },
+      { id: "cm1", author: "Kashmir Studio", text: "Your gallery is ready! Three days, four hundred frames, and some of the most beautiful light we've ever worked in. Let us know if you'd like any specific edits before printing.", createdAt: "2024-01-08T09:00:00Z", isPhotographer: true },
+      { id: "cm2", author: "Zara A.", text: "Kashmir Studio, we are absolutely speechless! The Baraat photos are incredible — Ami is already crying 😭❤️ Thank you so much!", createdAt: "2024-01-10T11:15:00Z", isPhotographer: false },
+      { id: "cm3", author: "Kashmir Studio", text: "Masha'Allah! That Baraat light was something else. Let us know when you're ready to design the album — we'd love to help pick the layout.", createdAt: "2024-01-10T12:00:00Z", isPhotographer: true },
     ],
     photos: WEDDING_PHOTOS,
   },
   {
     id: "c2",
-    title: "Pakistan Fashion Week — Editorial",
-    clientName: "PFDC Studio",
+    title: "Islamabad Fashion Week — Editorial",
+    clientName: "Islamabad Fashion Week",
     date: "March 22, 2024",
     coverImage: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1400&q=80",
     description: "Final selects from the PFW editorial coverage. High-res files ready for print and digital. Please proof and mark your top picks for retouching priority.",
@@ -299,14 +299,14 @@ export let CLIENT_ALBUMS: ClientAlbum[] = [
       { id: "dh4", photoId: "e1", photoTitle: "High fashion", downloadedAt: "2024-04-02T16:10:00Z", device: "iMac" },
     ],
     comments: [
-      { id: "cm4", author: "Ammar Shahid", text: "All 9 finals delivered. The backstage series turned out stronger than I expected — the light in that corridor was perfect. Very excited to see these in print.", createdAt: "2024-03-28T10:00:00Z", isPhotographer: true },
+      { id: "cm4", author: "Kashmir Studio", text: "All 9 finals delivered. The backstage series turned out stronger than we expected — the light in that corridor was perfect. Very excited to see these in print.", createdAt: "2024-03-28T10:00:00Z", isPhotographer: true },
     ],
     photos: EDITORIAL_PHOTOS,
   },
   {
     id: "c3",
-    title: "Islamabad Heights — Commercial",
-    clientName: "Habib Developers",
+    title: "Gujar Khan Heights — Commercial",
+    clientName: "Gujar Khan Developers",
     date: "October 18, 2023",
     coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1400&q=80",
     description: "Full delivery of the Islamabad architectural series. 80 finals from two shoot days. Commercial license included for all marketing and advertising use.",
@@ -316,8 +316,8 @@ export let CLIENT_ALBUMS: ClientAlbum[] = [
       { id: "dh5", photoId: "all", photoTitle: "Full Gallery", downloadedAt: "2023-10-25T09:00:00Z", device: "Windows PC" },
     ],
     comments: [
-      { id: "cm5", author: "Ammar Shahid", text: "All finals are ready. Let me know if you need any additional crops for billboard or brochure placements.", createdAt: "2023-10-22T10:00:00Z", isPhotographer: true },
-      { id: "cm6", author: "Usman H.", text: "Excellent work Ammar sahib! The team is very impressed. Exactly what we needed for the launch campaign.", createdAt: "2023-10-26T14:30:00Z", isPhotographer: false },
+      { id: "cm5", author: "Kashmir Studio", text: "All finals are ready. Let us know if you need any additional crops for billboard or brochure placements.", createdAt: "2023-10-22T10:00:00Z", isPhotographer: true },
+      { id: "cm6", author: "Usman H.", text: "Excellent work Kashmir Studio! The team is very impressed. Exactly what we needed for the launch campaign.", createdAt: "2023-10-26T14:30:00Z", isPhotographer: false },
     ],
     photos: COMMERCIAL_PHOTOS,
   },
@@ -341,7 +341,7 @@ export let BLOG_POSTS: BlogPost[] = [
 
 Shooting in Gilgit-Baltistan is unlike anything else I've done in Pakistan — and I've worked in the deserts of Cholistan, the passes of Khyber, and the streets of Karachi at midnight. The scale here is different. The mountains make you very small. The camera becomes honest.
 
-I drove up from Lahore in two stages, staying one night in Islamabad before taking the Karakoram Highway north. The KKH is one of the great road journeys of the world. Every bend is a new frame.
+I drove up from Rawalpindi in two stages, staying one night in Islamabad before taking the Karakoram Highway north. The KKH is one of the great road journeys of the world. Every bend is a new frame.
 
 **On altitude**
 
@@ -422,7 +422,7 @@ Nine finals from three days — backstage, runway, and street style. Three of th
     photos: PORTRAIT_PHOTOS.slice(0, 3),
     body: `Wedding photography in Pakistan has one challenge that doesn't exist the same way anywhere else in the world: the family. Not just the bride and groom — the parents, the siblings, the aunts and uncles who were there, who want copies, who have opinions. Delivering a gallery that works for everyone requires a system.
 
-After six years of refinement, here is mine.
+After fifteen years of refinement, here is mine.
 
 **The cull**
 
@@ -434,7 +434,7 @@ Every client gets a private, password-protected gallery. High-res files download
 
 **The album conversation**
 
-Most Pakistani families want a printed album. I recommend this strongly. I help choose the selects — usually 60–80 images — and I recommend three album makers in Lahore whose quality I trust. This part of the work matters as much as the shoot itself.
+Most Pakistani families want a printed album. I recommend this strongly. I help choose the selects — usually 60–80 images — and I recommend three album makers in Rawalpindi and Islamabad whose quality I trust. This part of the work matters as much as the shoot itself.
 
 **The extras**
 
@@ -442,22 +442,22 @@ Parents often want a separate set of their favourites. I include a "Family Portr
   },
   {
     id: "b5",
-    slug: "lahore-monsoon-photography",
-    title: "Shooting Lahore in the Monsoon",
-    subtitle: "July in Lahore: 38 degrees, 90% humidity, and the most dramatic skies in South Asia.",
+    slug: "monsoon-photography-pakistan",
+    title: "Shooting Pakistan in the Monsoon",
+    subtitle: "July in Pakistan: 38 degrees, 90% humidity, and the most dramatic skies in South Asia.",
     coverImage: "https://images.unsplash.com/photo-1529636798458-92182e662485?w=1400&q=80",
     category: "Travel",
     date: "August 1, 2024",
     readTime: 5,
-    tags: ["travel", "lahore", "landscape"],
+    tags: ["travel", "pakistan", "landscape"],
     photos: [...WEDDING_PHOTOS].reverse().slice(0, 4),
-    body: `I have lived in Lahore my whole life and I still don't know how to prepare for the monsoon. July arrives and the city becomes someone else's city. The air smells of wet earth and jasmine. The old streets flood in twenty minutes. The Badshahi Mosque glows against clouds that look borrowed from a painting.
+    body: `I have lived in the Pothohar region my whole life and I still don't know how to prepare for the monsoon. July arrives and the region becomes someone else's land. The air smells of wet earth and jasmine. The streets flood in twenty minutes. The Faisal Mosque glows against clouds that look borrowed from a painting.
 
 I go out in it every year with a camera and a sealed bag.
 
 **Why monsoon?**
 
-The light. The drama. The way everything becomes more itself — the old city more labyrinthine, the Ravi more alive, the people more present because they're moving through something together. Monsoon photography in Lahore is urban landscape photography at its most honest.
+The light. The drama. The way everything becomes more itself — the old city more labyrinthine, the rivers more alive, the people more present because they're moving through something together. Monsoon photography in Pakistan is urban landscape photography at its most honest.
 
 **On equipment**
 
@@ -465,9 +465,9 @@ My Sony A7R V is weather-sealed. My lenses are not all equally so. I carry a mic
 
 **The frames I remember**
 
-A chai wallah at Lakshmi Chowk, rain sheeting behind him, serving tea like nothing is happening. Three school boys running barefoot through a river that used to be Urdu Bazaar. The call to prayer echoing off wet walls at Masjid Wazir Khan at dusk.
+A chai wallah in Rawalpindi's bazaar, rain sheeting behind him, serving tea like nothing is happening. Three school boys running barefoot through a river that used to be a street. The call to prayer echoing off wet walls at Faisal Mosque at dusk.
 
-Pakistan is a photographer's country. Lahore in July is its highest argument.`,
+Pakistan is a photographer's country. The Pothohar region in July is its highest argument.`,
   },
 ];
 
@@ -478,66 +478,66 @@ export let SERVICES: ServicePackage[] = [
     id: "s1",
     name: "Mehndi Package",
     category: "Weddings",
-    price: 350,
+    price: 98000,
     duration: "4–5 hours",
     coverImage: "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80",
-    description: "Full coverage of the Mehndi function — dancing, dholak, family moments, and the bride's preparation. Indoor and outdoor. One photographer.",
+    description: "Full coverage of the Mehndi function — dancing, dholak, family moments, and the bride's preparation. Indoor and outdoor. One photographer. Serving Gujar Khan, Rawalpindi, and Islamabad.",
     includes: ["4–5 hour coverage", "One photographer", "200–250 edited high-res images", "Private online gallery (12 months)", "Digital delivery within 2 weeks"],
-    addOns: ["Second photographer +PKR 25,000", "Drone shots +PKR 30,000", "Rush delivery (5 days) +PKR 15,000"],
+    addOns: ["Second photographer +PKR 50,000", "Drone shots +PKR 40,000", "Rush delivery (5 days) +PKR 25,000"],
   },
   {
     id: "s2",
     name: "Full Wedding (3 Events)",
     category: "Weddings",
-    price: 1200,
+    price: 336000,
     priceNote: "Starting at",
     duration: "3 days",
     coverImage: "https://images.unsplash.com/photo-1529636798458-92182e662485?w=800&q=80",
-    description: "Complete three-day coverage — Mehndi, Baraat, and Walima. Two photographers across all events. Pakistan's most complete wedding photography package.",
+    description: "Complete three-day coverage — Mehndi, Baraat, and Walima. Two photographers across all events. Serving Gujar Khan, Rawalpindi, Islamabad, and across Pakistan.",
     includes: ["3-day coverage (Mehndi, Baraat, Walima)", "Two photographers", "500–700 edited high-res images", "Pre-wedding portrait session", "Private online gallery (12 months)", "Delivery in 4–5 weeks"],
-    addOns: ["Cinematic highlight film +$400", "Drone/aerial footage +$200", "Album design & print (60 spreads) +$300", "Same-day highlight edit +$150"],
+    addOns: ["Cinematic highlight film +PKR 100,000", "Drone/aerial footage +PKR 50,000", "Album design & print (60 spreads) +PKR 80,000", "Same-day highlight edit +PKR 40,000"],
     popular: true,
   },
   {
     id: "s3",
     name: "Portrait Session",
     category: "Portraits",
-    price: 120,
+    price: 33600,
     duration: "1.5 hours",
     coverImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&q=80",
-    description: "Personal, professional, or family portraits. Lahore studio or outdoor location of your choice. Perfect for LinkedIn, brand work, or personal milestones.",
-    includes: ["90-minute session", "One location (Lahore)", "40–60 edited images", "Private online gallery (6 months)", "Delivery in 1 week"],
-    addOns: ["Additional location +PKR 10,000", "Hair & makeup referral", "Extra family member +PKR 5,000"],
+    description: "Personal, professional, or family portraits. Studio or outdoor location of your choice in Gujar Khan, Rawalpindi, or Islamabad. Perfect for LinkedIn, brand work, or personal milestones.",
+    includes: ["90-minute session", "One location", "40–60 edited images", "Private online gallery (6 months)", "Delivery in 1 week"],
+    addOns: ["Additional location +PKR 15,000", "Hair & makeup referral", "Extra family member +PKR 10,000"],
   },
   {
     id: "s4",
     name: "Fashion & Editorial",
     category: "Editorial",
-    price: 500,
+    price: 140000,
     priceNote: "Half-day rate",
     duration: "Full or half day",
     coverImage: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80",
-    description: "Campaign, lookbook, and editorial work for Pakistani fashion brands, designers, and agencies. Day rate or full project quotes available.",
+    description: "Campaign, lookbook, and editorial work for Pakistani fashion brands, designers, and agencies. Day rate or full project quotes available. Serving Islamabad, Rawalpindi, and beyond.",
     includes: ["Half-day (4 hrs) or full-day (8 hrs) coverage", "Up to 2 locations", "30–50 edited finals (half-day)", "Commercial license included", "Delivery in 2 weeks", "Pre-production consultation"],
-    addOns: ["Full-day rate +$450", "Drone content +$200", "BTS video +$300"],
+    addOns: ["Full-day rate +PKR 120,000", "Drone content +PKR 50,000", "BTS video +PKR 80,000"],
   },
   {
     id: "s5",
     name: "Commercial & Brand",
     category: "Commercial",
-    price: 800,
+    price: 224000,
     priceNote: "Day rate",
     duration: "Full day",
     coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
-    description: "Architecture, product, brand, and corporate photography for Pakistani businesses. Licensed for advertising and marketing use. Available across Lahore, Karachi, and Islamabad.",
+    description: "Architecture, product, brand, and corporate photography for Pakistani businesses. Licensed for advertising and marketing use. Serving Gujar Khan, Rawalpindi, Islamabad, and across Pakistan.",
     includes: ["8-hour shoot day", "Up to 3 locations", "50–80 edited finals", "Full commercial license", "Delivery in 2 weeks", "Location scouting included"],
-    addOns: ["Multi-day discount available", "Drone/aerial add-on +$200", "Video BTS +$300"],
+    addOns: ["Multi-day discount available", "Drone/aerial add-on +PKR 50,000", "Video BTS +PKR 80,000"],
   },
   {
     id: "s6",
     name: "Fine Art Print",
     category: "Landscapes",
-    price: 80,
+    price: 22400,
     priceNote: "Per image",
     duration: "On-demand",
     coverImage: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
@@ -553,7 +553,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: "t1",
     name: "Zara & Bilal A.",
     role: "Wedding clients, December 2023",
-    text: "Ammar bhai ne jo kaam kiya hai woh sirf photography nahin — ye yadein hain. Every frame from our Baraat felt like something out of a film. Our entire family is in love with the gallery.",
+    text: "Kashmir Studio ne jo kaam kiya hai woh sirf photography nahin — ye yadein hain. Every frame from our Baraat felt like something out of a film. Our entire family is in love with the gallery.",
     albumId: "a1",
     rating: 5,
     date: "January 2024",
@@ -561,9 +561,9 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: "t2",
-    name: "PFDC Studio",
+    name: "Islamabad Fashion Week",
     role: "Editorial client, March 2024",
-    text: "Second season working with Ammar and the standard keeps rising. He understood the brief without us explaining it twice, and the backstage series he delivered was exactly the story we wanted to tell.",
+    text: "Second season working with Kashmir Studio and the standard keeps rising. They understood the brief without us explaining it twice, and the backstage series they delivered was exactly the story we wanted to tell.",
     rating: 5,
     date: "April 2024",
   },
@@ -571,7 +571,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: "t3",
     name: "Sana & Hamza R.",
     role: "Wedding clients, June 2024",
-    text: "We had our Nikah in Nathia Gali and Ammar drove up from Lahore without a single complaint. The forest photos are hanging in our lounge now. Guests ask about them every time they visit.",
+    text: "We had our Nikah in Murree and Kashmir Studio traveled from Gujar Khan without a single complaint. The forest photos are hanging in our lounge now. Guests ask about them every time they visit.",
     albumId: "a6",
     rating: 5,
     date: "July 2024",
@@ -581,15 +581,15 @@ export const TESTIMONIALS: Testimonial[] = [
     id: "t4",
     name: "Tariq Mahmood",
     role: "Portrait client, February 2024",
-    text: "I needed professional portraits for my architecture firm's rebrand. Ammar had the whole session planned out before I arrived. The images looked nothing like the LinkedIn headshots I was dreading — they looked like me.",
+    text: "I needed professional portraits for my architecture firm's rebrand. Kashmir Studio had the whole session planned out before I arrived. The images looked nothing like the LinkedIn headshots I was dreading — they looked like me.",
     rating: 5,
     date: "March 2024",
   },
   {
     id: "t5",
-    name: "Habib Developers",
+    name: "Gujar Khan Developers",
     role: "Commercial client, October 2023",
-    text: "Ammar delivered our Islamabad project on time, on budget, and the quality exceeded what we'd briefed. The images launched our campaign and we've already booked him for the next development.",
+    text: "Kashmir Studio delivered our Gujar Khan project on time, on budget, and the quality exceeded what we'd briefed. The images launched our campaign and we've already booked them for the next development.",
     albumId: "a3",
     rating: 5,
     date: "November 2023",
@@ -603,7 +603,7 @@ export const PRESS_FEATURES: PressFeature[] = [
     id: "p1",
     publication: "Aurora Magazine",
     title: "Pakistan's New Wave: Photographers Redefining the Visual Language of the Country",
-    description: "A feature on six Pakistani photographers whose work is expanding what documentary and commercial photography can look like. Ammar's Hunza landscape series anchored the cover story.",
+    description: "A feature on six Pakistani photographers whose work is expanding what documentary and commercial photography can look like. Kashmir Studio's landscape series anchored the cover story.",
     date: "October 2023",
     category: "Feature",
     coverImage: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
@@ -620,8 +620,8 @@ export const PRESS_FEATURES: PressFeature[] = [
   {
     id: "p3",
     publication: "Dawn Images",
-    title: "In Frame: Ammar Shahid on Shooting Pakistan From the Inside",
-    description: "A long-form interview on growing up in Lahore, the responsibility of documenting Pakistani culture, and why the most important photography is still happening in the streets.",
+    title: "In Frame: Kashmir Studio on Shooting Pakistan From the Inside",
+    description: "A long-form interview on documenting Pakistani culture from the Pothohar region, the responsibility of wedding photography, and why the most important photography is still happening in the streets.",
     date: "May 2024",
     category: "Interview",
     coverImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&q=80",
@@ -630,7 +630,7 @@ export const PRESS_FEATURES: PressFeature[] = [
     id: "p4",
     publication: "Asia Photography Awards",
     title: "Gold — Documentary Series, South Asia",
-    description: "The Walled City portrait series received gold at the Asia Photography Awards 2024 in the documentary category, recognised for 'intimacy, restraint, and cultural depth.'",
+    description: "The Rawalpindi bazaar portrait series received gold at the Asia Photography Awards 2024 in the documentary category, recognised for 'intimacy, restraint, and cultural depth.'",
     date: "March 2024",
     category: "Award",
     coverImage: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
@@ -638,8 +638,8 @@ export const PRESS_FEATURES: PressFeature[] = [
   {
     id: "p5",
     publication: "Instep — The News",
-    title: "Behind the Lens at Pakistan Fashion Week",
-    description: "A behind-the-scenes feature on the photographers who document Pakistan's fashion industry. Ammar's PFW backstage series was highlighted as the definitive coverage of the season.",
+    title: "Behind the Lens at Islamabad Fashion Week",
+    description: "A behind-the-scenes feature on the photographers who document Pakistan's fashion industry. Kashmir Studio's Islamabad Fashion Week backstage series was highlighted as the definitive coverage of the season.",
     date: "April 2024",
     category: "Feature",
     coverImage: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80",
@@ -661,25 +661,25 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     id: "f1",
     question: "How far in advance should I book for a wedding?",
-    answer: "For weddings in peak season (November–February), I recommend reaching out 8–12 months in advance. Lahore's wedding calendar fills up quickly in the winter months. Portrait and commercial sessions can usually be booked with 2–3 weeks notice. I take on a limited number of weddings per season to give each family my full attention.",
+    answer: "For weddings in peak season (November–February), we recommend reaching out 8–12 months in advance. The wedding calendar in Rawalpindi, Islamabad, and Gujar Khan fills up quickly in the winter months. Portrait and commercial sessions can usually be booked with 2–3 weeks notice. We take on a limited number of weddings per season to give each family our full attention.",
     category: "Booking",
   },
   {
     id: "f2",
     question: "Do you travel outside Lahore?",
-    answer: "Yes — I regularly travel to Karachi, Islamabad, and destinations across Pakistan. I've covered weddings in Nathia Gali, Murree, Hunza, and Swat, and editorial work in Karachi and Islamabad. Travel within Pakistan is usually quoted separately. International destination work is also available.",
+    answer: "Yes — we regularly travel across Pakistan from our base in Gujar Khan, Rawalpindi, and Islamabad. We've covered weddings in Murree, Hunza, Swat, and beyond, and editorial work across the country. Travel within Pakistan is usually quoted separately. International destination work is also available.",
     category: "Booking",
   },
   {
     id: "f3",
     question: "How long until I receive my photos?",
-    answer: "Portrait sessions: 5–7 days. Single-event weddings: 2–3 weeks. Full three-day weddings: 4–5 weeks. Commercial and editorial projects: 2 weeks. Rush delivery is available at an additional charge. I'd rather deliver work I'm proud of than rush something that matters.",
+    answer: "Portrait sessions: 5–7 days. Single-event weddings: 2–3 weeks. Full three-day weddings: 4–5 weeks. Commercial and editorial projects: 2 weeks. Rush delivery is available at an additional charge. We'd rather deliver work we're proud of than rush something that matters.",
     category: "Delivery",
   },
   {
     id: "f4",
     question: "Do you cover all three wedding events — Mehndi, Baraat, and Walima?",
-    answer: "Yes. My Full Wedding package covers all three events with two photographers across all days. You can also book individual events — Mehndi, Baraat, or Walima — as standalone packages. Most families prefer the full three-day coverage so nothing is missed.",
+    answer: "Yes. Our Full Wedding package covers all three events with two photographers across all days. You can also book individual events — Mehndi, Baraat, or Walima — as standalone packages. Most families prefer the full three-day coverage so nothing is missed.",
     category: "Process",
   },
   {
@@ -697,7 +697,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     id: "f7",
     question: "Do you offer printed albums?",
-    answer: "Yes, and I strongly recommend them. I work with trusted album printers in Lahore and can guide you through the design and selection process. A printed album from your wedding is something your children will hold one day. Digital galleries are convenient — albums are permanent.",
+    answer: "Yes, and we strongly recommend them. We work with trusted album printers in Rawalpindi and Islamabad and can guide you through the design and selection process. A printed album from your wedding is something your children will hold one day. Digital galleries are convenient — albums are permanent.",
     category: "Process",
   },
   {
@@ -715,7 +715,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     id: "f10",
     question: "Do you bring a second photographer?",
-    answer: "Yes. My Full Wedding package includes two photographers across all three days. A second photographer can be added to any other package. My second shooters are working photographers — not assistants — who deliver independently and extend the coverage significantly.",
+    answer: "Yes. Our Full Wedding package includes two photographers across all three days. A second photographer can be added to any other package. Our second shooters are working photographers — not assistants — who deliver independently and extend the coverage significantly.",
     category: "Process",
   },
 ];
@@ -755,29 +755,29 @@ export interface SiteSettings {
 }
 
 export const DEFAULT_SETTINGS: SiteSettings = {
-  name: "Ammar Shahid",
-  tagline: "Photography & Visual Storytelling",
-  bio: "Lahore-based photographer with over a decade of work spanning weddings, editorial, portrait, and commercial photography across Pakistan and beyond.",
-  email: "hello@ammarshahid.pk",
-  phone: "+92 300 123 4567",
-  location: "DHA Phase 5, Lahore",
-  availability: "Currently booking Nov 2025 – Feb 2026",
-  instagram: "@ammarshahidphoto",
-  behance: "ammarshahid",
-  linkedin: "ammarshahid",
-  metaTitle: "Ammar Shahid Photography — Lahore, Pakistan",
-  metaDescription: "Award-winning wedding, editorial, and portrait photographer based in Lahore. Covering weddings and commercial projects across Pakistan.",
+  name: "Kashmir Studio",
+  tagline: "Film & Photography",
+  bio: "Film & photography studio based in Gujar Khan, Rawalpindi, and Islamabad with 15 years of experience covering weddings and events across Pakistan.",
+  email: "kashmirstudio35@gmail.com",
+  phone: "03339566039",
+  location: "Gujar Khan, Rawalpindi, Islamabad",
+  availability: "Currently booking for 2025–2026",
+  instagram: "@kashmirstudio",
+  behance: "kashmirstudio",
+  linkedin: "kashmirstudio",
+  metaTitle: "Kashmir Studio — Film & Photography, Pakistan",
+  metaDescription: "Professional film & photography studio based in Gujar Khan, Rawalpindi, and Islamabad. 15 years of experience covering weddings and events across Pakistan.",
 };
 
 // ─── Bookings (dummy) ─────────────────────────────────────────────
 
 export let BOOKINGS: Booking[] = [
-  { id: "bk1", name: "Ayesha & Faisal Khan", email: "ayesha@example.com", service: "Full Wedding (3 Events)", date: "December 6, 2025", message: "We're planning a three-day wedding in Lahore, around 400 guests. Mehndi at home, Baraat and Walima at a venue in Gulberg. Would love to discuss.", status: "confirmed", createdAt: "2025-05-10T09:00:00Z" },
+  { id: "bk1", name: "Ayesha & Faisal Khan", email: "ayesha@example.com", service: "Full Wedding (3 Events)", date: "December 6, 2025", message: "We're planning a three-day wedding in Rawalpindi, around 400 guests. Mehndi at home, Baraat and Walima at a venue in Saddar. Would love to discuss.", status: "confirmed", createdAt: "2025-05-10T09:00:00Z" },
   { id: "bk2", name: "Mohsin Raza", email: "mohsin@example.com", service: "Portrait Session", date: "June 20, 2025", message: "Need corporate headshots and a few lifestyle portraits for a new business website launch.", status: "pending", createdAt: "2025-05-18T14:30:00Z" },
-  { id: "bk3", name: "Nida Pasha — Atelier", email: "nida@nidapasha.com", service: "Fashion & Editorial", date: "July 5, 2025", message: "Summer Pret campaign. 4 looks, Lahore or Islamabad, rooftop or heritage location. Full day shoot.", status: "pending", createdAt: "2025-05-20T11:00:00Z" },
-  { id: "bk4", name: "Hina & Usman Siddiqui", email: "hina@example.com", service: "Mehndi Package", date: "November 28, 2025", message: "Just the Mehndi function — indoor venue in Defence. About 200 guests, evening event, lots of dancing.", status: "confirmed", createdAt: "2025-04-28T16:00:00Z" },
-  { id: "bk5", name: "Crescent Builders", email: "info@crescentbuilders.pk", service: "Commercial & Brand", date: "June 10, 2025", message: "New housing scheme in Bahria Town Lahore — need architectural photography for our launch brochure and website.", status: "declined", createdAt: "2025-05-05T10:00:00Z" },
-  { id: "bk6", name: "Mariam & Saad Butt", email: "mariam@example.com", service: "Full Wedding (3 Events)", date: "January 17, 2026", message: "Lahore wedding, traditional ceremony with a destination element — planning the Walima in Nathia Gali. Would love to discuss logistics.", status: "pending", createdAt: "2025-05-22T08:00:00Z" },
+  { id: "bk3", name: "Nida Pasha — Atelier", email: "nida@nidapasha.com", service: "Fashion & Editorial", date: "July 5, 2025", message: "Summer Pret campaign. 4 looks, Islamabad or Rawalpindi, rooftop or heritage location. Full day shoot.", status: "pending", createdAt: "2025-05-20T11:00:00Z" },
+  { id: "bk4", name: "Hina & Usman Siddiqui", email: "hina@example.com", service: "Mehndi Package", date: "November 28, 2025", message: "Just the Mehndi function — indoor venue in Gujar Khan. About 200 guests, evening event, lots of dancing.", status: "confirmed", createdAt: "2025-04-28T16:00:00Z" },
+  { id: "bk5", name: "Gujar Khan Builders", email: "info@gkbuilders.pk", service: "Commercial & Brand", date: "June 10, 2025", message: "New housing scheme in Gujar Khan — need architectural photography for our launch brochure and website.", status: "declined", createdAt: "2025-05-05T10:00:00Z" },
+  { id: "bk6", name: "Mariam & Saad Butt", email: "mariam@example.com", service: "Full Wedding (3 Events)", date: "January 17, 2026", message: "Rawalpindi wedding, traditional ceremony with a destination element — planning the Walima in Murree. Would love to discuss logistics.", status: "pending", createdAt: "2025-05-22T08:00:00Z" },
 ];
 
 // ─── Booking Calendar ─────────────────────────────────────────────

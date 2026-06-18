@@ -38,7 +38,7 @@ export default function AdminLayout() {
     <>
       <div className="px-6 py-6 border-b border-white/6">
         <p className="font-serif text-lg text-white">Admin</p>
-        <p className="text-white/30 text-[10px] tracking-[0.2em] uppercase mt-0.5">Ammar Shahid Photography</p>
+        <p className="text-white/30 text-[10px] tracking-[0.2em] uppercase mt-0.5">Kashmir Studio</p>
       </div>
 
       <nav className="flex-1 py-4 overflow-y-auto" data-testid="admin-nav">

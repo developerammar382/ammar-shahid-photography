@@ -26,8 +26,8 @@ function NewGalleryModal({ onSave, onClose }: { onSave: (a: ClientAlbum) => void
       comments: [
         {
           id: `cm${Date.now()}`,
-          author: "Ammar Shahid",
-          text: "Your gallery is ready! Take a look and let me know if you have any questions.",
+          author: "Kashmir Studio",
+          text: "Your gallery is ready! Take a look and let us know if you have any questions.",
           createdAt: new Date().toISOString(),
           isPhotographer: true,
         },

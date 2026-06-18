@@ -15,7 +15,7 @@ const NAV_LINKS = [
   },
   { to: "/services", label: "Services" },
   { to: "/about", label: "About" },
-  { to: "/client", label: "Client Login" },
+  // { to: "/client", label: "Client Login" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -27,7 +27,7 @@ const MOBILE_NAV = [
   { to: "/press", label: "Press" },
   { to: "/faq", label: "FAQ" },
   { to: "/about", label: "About" },
-  { to: "/client", label: "Client Login" },
+  // { to: "/client", label: "Client Login" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -71,7 +71,7 @@ export default function Header() {
       >
         <div className="max-w-7xl mx-auto px-6 md:px-10 h-16 flex items-center justify-between">
           <Link to="/" className="font-serif text-xl tracking-wider text-white hover:text-white/80 transition-colors" data-testid="link-logo">
-            AMMAR SHAHID
+            KASHMIR STUDIO
           </Link>
 
           <nav className="hidden md:flex items-center gap-8" data-testid="nav-desktop">
